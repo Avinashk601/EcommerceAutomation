@@ -1,0 +1,63 @@
+2026-11-30 20:09:37.634 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\avina\OneDrive\Desktop\saucedemo-pom-framework\testng.xml
+
+2026-11-30 20:09:44.476 [main] INFO  com.saucedemo.base.BaseTest - Opening SauceDemo URL: https://www.saucedemo.com/
+2026-11-30 20:09:44.889 [main] INFO  com.saucedemo.listeners.TestEventListener - WebDriver Event - Navigated to URL: https://www.saucedemo.com/
+2026-11-30 20:09:47.606 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.id: login-button
+2026-11-30 20:09:47.827 [main] INFO  com.saucedemo.utils.ActionUtils - Retrieved dropdown options: [Name (A to Z), Name (Z to A), Price (low to high), Price (high to low)]
+2026-11-30 20:09:47.974 [main] INFO  com.saucedemo.listeners.TestEventListener - WebDriver Event - Element clicked
+2026-11-30 20:09:48.029 [main] INFO  com.saucedemo.utils.ActionUtils - Selected dropdown option: Price (low to high)
+2026-11-30 20:09:48.305 [main] INFO  com.saucedemo.base.BaseTest - Closing browser session
+2026-11-30 20:09:49.758 [main] INFO  com.saucedemo.base.BaseTest - Opening SauceDemo URL: https://www.saucedemo.com/
+2026-11-30 20:09:50.193 [main] INFO  com.saucedemo.listeners.TestEventListener - WebDriver Event - Navigated to URL: https://www.saucedemo.com/
+2026-11-30 20:09:52.765 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.id: login-button
+2026-11-30 20:09:52.800 [main] INFO  com.saucedemo.base.BaseTest - Captured login warning: Epic sadface: Sorry, this user has been locked out.
+2026-11-30 20:09:55.309 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.id: login-button
+2026-11-30 20:09:57.613 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.id: add-to-cart-sauce-labs-backpack
+2026-11-30 20:09:59.802 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.className: shopping_cart_link
+2026-11-30 20:10:01.969 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.id: checkout
+2026-11-30 20:10:04.196 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.id: continue
+2026-11-30 20:10:04.229 [main] INFO  com.saucedemo.base.BaseTest - Captured checkout warning: Error: First Name is required
+2026-11-30 20:10:04.233 [main] INFO  com.saucedemo.base.BaseTest - Closing browser session
+2026-11-30 20:10:05.518 [main] INFO  com.saucedemo.base.BaseTest - Opening SauceDemo URL: https://www.saucedemo.com/
+2026-11-30 20:10:05.950 [main] INFO  com.saucedemo.listeners.TestEventListener - WebDriver Event - Navigated to URL: https://www.saucedemo.com/
+2026-11-30 20:10:08.481 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.id: login-button
+2026-11-30 20:10:08.555 [main] INFO  com.saucedemo.utils.ActionUtils - Scrolled down to bottom of web page
+2026-11-30 20:10:08.597 [main] INFO  com.saucedemo.utils.ActionUtils - Scrolled element into view: By.className: footer
+2026-11-30 20:10:10.916 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.cssSelector: li.social_linkedin a
+2026-11-30 20:10:10.947 [main] INFO  com.saucedemo.utils.ActionUtils - Switched focus to child browser window: B260A08B08B0B381CD6415B187FB2B45
+2026-11-30 20:10:13.822 [main] INFO  com.saucedemo.base.BaseTest - Closing browser session
+2026-11-30 20:10:15.173 [main] INFO  com.saucedemo.base.BaseTest - Opening SauceDemo URL: https://www.saucedemo.com/
+2026-11-30 20:10:15.581 [main] INFO  com.saucedemo.listeners.TestEventListener - WebDriver Event - Navigated to URL: https://www.saucedemo.com/
+2026-11-30 20:10:18.157 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.id: login-button
+2026-11-30 20:10:25.409 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.id: add-to-cart-sauce-labs-backpack
+2026-11-30 20:10:27.608 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.className: shopping_cart_link
+2026-11-30 20:10:29.820 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.id: checkout
+2026-11-30 20:10:32.314 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.id: continue
+2026-11-30 20:10:34.519 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.id: finish
+2026-11-30 20:10:34.592 [main] INFO  com.saucedemo.base.BaseTest - Closing browser session
+2026-11-30 20:10:35.908 [main] INFO  com.saucedemo.base.BaseTest - Opening SauceDemo URL: https://www.saucedemo.com/
+2026-11-30 20:10:36.388 [main] INFO  com.saucedemo.listeners.TestEventListener - WebDriver Event - Navigated to URL: https://www.saucedemo.com/
+2026-11-30 20:10:38.977 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.id: login-button
+2026-11-30 20:10:39.021 [main] INFO  com.saucedemo.utils.ActionUtils - Scrolled down to bottom of web page
+2026-11-30 20:10:39.128 [main] INFO  com.saucedemo.utils.ActionUtils - Scrolled element into view: By.className: footer
+2026-11-30 20:10:39.211 [main] INFO  com.saucedemo.base.BaseTest - Closing browser session
+2026-11-30 20:10:40.473 [main] INFO  com.saucedemo.base.BaseTest - Opening SauceDemo URL: https://www.saucedemo.com/
+2026-11-30 20:10:40.958 [main] INFO  com.saucedemo.listeners.TestEventListener - WebDriver Event - Navigated to URL: https://www.saucedemo.com/
+2026-11-30 20:10:43.444 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.id: login-button
+2026-11-30 20:10:45.711 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on WebElement
+2026-11-30 20:10:47.949 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.id: back-to-products
+2026-11-30 20:10:50.151 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.className: shopping_cart_link
+2026-11-30 20:10:50.180 [main] ERROR com.saucedemo.listeners.TestEventListener - WebDriver Event Error in isDisplayed: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.38)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [aa8b6d3167292bcb54300a1a4f92083c, isElementDisplayed {id=f.B2BEFC33194E39972536CA8F274A10CF.d.ABBFE8F098CE6A331569863B35AF775B.e.165}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.38, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\avina\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61355}, goog:processID: 9732, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61355/devtoo..., se:cdpVersion: 158.0.8127.38, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (aa8b6d3167292bcb54300a1a4f92083c)] -> id: react-burger-menu-btn]
+Session ID: aa8b6d3167292bcb54300a1a4f92083c
+2026-11-30 20:10:52.857 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.id: react-burger-menu-btn
+2026-11-30 20:10:55.588 [main] INFO  com.saucedemo.utils.ActionUtils - Performed Actions hover & click on: By.id: inventory_sidebar_link
+2026-11-30 20:10:55.656 [main] INFO  com.saucedemo.base.BaseTest - Closing browser session

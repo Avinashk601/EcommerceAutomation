@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-30T20:09:37 IST" name="SauceDemo Automation Suite" finished-at="2026-11-30T20:10:55 IST" duration-ms="78264">
+    <groups>
+    </groups>
+    <test started-at="2026-11-30T20:09:37 IST" name="SauceDemo End-to-End Scenarios" finished-at="2026-11-30T20:10:55 IST" duration-ms="78264">
+      <class name="com.saucedemo.tests.SauceDemoFlowTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.saucedemo.tests.SauceDemoFlowTest@242aa8d9]" started-at="2026-11-30T20:09:37 IST" name="setUp" finished-at="2026-11-30T20:09:44 IST" duration-ms="7177" status="PASS">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyDropdownSortSearchAndDataRetrieval()[pri:1, instance:com.saucedemo.tests.SauceDemoFlowTest@242aa8d9]" started-at="2026-11-30T20:09:44 IST" name="verifyDropdownSortSearchAndDataRetrieval" description="Scenario 1: Dropdown sorting, product search filtering, and storing retrieved data in Java Collections" finished-at="2026-11-30T20:09:48 IST" duration-ms="3414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDropdownSortSearchAndDataRetrieval -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.SauceDemoFlowTest@242aa8d9]" started-at="2026-11-30T20:09:48 IST" name="tearDown" finished-at="2026-11-30T20:09:48 IST" duration-ms="384" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.saucedemo.tests.SauceDemoFlowTest@242aa8d9]" started-at="2026-11-30T20:09:48 IST" name="setUp" finished-at="2026-11-30T20:09:50 IST" duration-ms="1502" status="PASS">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyCapturingWarningMessages()[pri:2, instance:com.saucedemo.tests.SauceDemoFlowTest@242aa8d9]" started-at="2026-11-30T20:09:50 IST" name="verifyCapturingWarningMessages" description="Scenario 2: Capture warning messages on locked-out login and incomplete checkout form" finished-at="2026-11-30T20:10:04 IST" duration-ms="14036" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCapturingWarningMessages -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.SauceDemoFlowTest@242aa8d9]" started-at="2026-11-30T20:10:04 IST" name="tearDown" finished-at="2026-11-30T20:10:04 IST" duration-ms="244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.saucedemo.tests.SauceDemoFlowTest@242aa8d9]" started-at="2026-11-30T20:10:04 IST" name="setUp" finished-at="2026-11-30T20:10:05 IST" duration-ms="1474" status="PASS">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyMultipleBrowserWindowsHandling()[pri:3, instance:com.saucedemo.tests.SauceDemoFlowTest@242aa8d9]" started-at="2026-11-30T20:10:05 IST" name="verifyMultipleBrowserWindowsHandling" description="Scenario 3: Handle multiple browser windows from footer social link and return to main window" finished-at="2026-11-30T20:10:13 IST" duration-ms="7850" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMultipleBrowserWindowsHandling -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.SauceDemoFlowTest@242aa8d9]" started-at="2026-11-30T20:10:13 IST" name="tearDown" finished-at="2026-11-30T20:10:14 IST" duration-ms="338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.saucedemo.tests.SauceDemoFlowTest@242aa8d9]" started-at="2026-11-30T20:10:14 IST" name="setUp" finished-at="2026-11-30T20:10:15 IST" duration-ms="1422" status="PASS">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyElementPresenceAndStateChecks()[pri:4, instance:com.saucedemo.tests.SauceDemoFlowTest@242aa8d9]" started-at="2026-11-30T20:10:15 IST" name="verifyElementPresenceAndStateChecks" description="Scenario 4: Validation checks for element presence, button toggle state, and end-to-end order flow" finished-at="2026-11-30T20:10:34 IST" duration-ms="19001" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyElementPresenceAndStateChecks -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.SauceDemoFlowTest@242aa8d9]" started-at="2026-11-30T20:10:34 IST" name="tearDown" finished-at="2026-11-30T20:10:34 IST" duration-ms="287" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.saucedemo.tests.SauceDemoFlowTest@242aa8d9]" started-at="2026-11-30T20:10:34 IST" name="setUp" finished-at="2026-11-30T20:10:36 IST" duration-ms="1508" status="PASS">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyScrollDownAndFooterVisibility()[pri:5, instance:com.saucedemo.tests.SauceDemoFlowTest@242aa8d9]" started-at="2026-11-30T20:10:36 IST" name="verifyScrollDownAndFooterVisibility" description="Scenario 5: Scroll down web page and verify footer visibility &amp; text" finished-at="2026-11-30T20:10:39 IST" duration-ms="2814" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyScrollDownAndFooterVisibility -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.SauceDemoFlowTest@242aa8d9]" started-at="2026-11-30T20:10:39 IST" name="tearDown" finished-at="2026-11-30T20:10:39 IST" duration-ms="221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.saucedemo.tests.SauceDemoFlowTest@242aa8d9]" started-at="2026-11-30T20:10:39 IST" name="setUp" finished-at="2026-11-30T20:10:40 IST" duration-ms="1525" status="PASS">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyNavigateBackToHomePage()[pri:6, instance:com.saucedemo.tests.SauceDemoFlowTest@242aa8d9]" started-at="2026-11-30T20:10:40 IST" name="verifyNavigateBackToHomePage" description="Scenario 6: Navigate to product details page and navigate back to home page" finished-at="2026-11-30T20:10:55 IST" duration-ms="14695" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNavigateBackToHomePage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.SauceDemoFlowTest@242aa8d9]" started-at="2026-11-30T20:10:55 IST" name="tearDown" finished-at="2026-11-30T20:10:55 IST" duration-ms="258" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.saucedemo.tests.SauceDemoFlowTest -->
+    </test> <!-- SauceDemo End-to-End Scenarios -->
+  </suite> <!-- SauceDemo Automation Suite -->
+</testng-results>
